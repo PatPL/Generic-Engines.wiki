@@ -10,7 +10,7 @@ Click the first, + button to add new engine to the list. The engine should appea
 
 ![](https://imgur.com/siuMEB5.png)
 
-Double click a field to open edit mode. Commit your change by clicking Enter, ok clicking off the field. Don't forget to mark the engine as 'Active' (First checkbox field). Inactive engines will be excluded while exporting. (They will still be saved to the engine list).
+Double click a field to open edit mode. Commit your change by clicking Enter, ok clicking off the field. Don't forget to mark the engine as 'Active' (First checkbox field). Inactive engines will be excluded while exporting. (They will still be saved to the engine list). [More about .enl & .cfg files](https://github.com/PatPL/Generic-Engines/wiki/Differences-between-.enl-&-.cfg-files)
 
 ***
 
