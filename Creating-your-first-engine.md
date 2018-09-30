@@ -1,3 +1,5 @@
+(This guide shows Generic Engines v0.0.1, let me know if it gets too outdated)
+
 ## This tutorial will guide you through the process of creating your first engine and exporting it to KSP.
 
 ![](https://imgur.com/XDwVgS4.png)
@@ -27,3 +29,9 @@ Move the engine to your KSP's GameData folder. You can create your own folder in
 ***
 
 Now launch KSP and check if the engine is there.
+
+![](https://imgur.com/V46sWsT.png)
+
+***
+
+That's it! Have fun!
