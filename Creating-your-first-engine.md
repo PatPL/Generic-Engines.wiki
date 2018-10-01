@@ -16,7 +16,7 @@ Double click a field to open edit mode. Commit your change by clicking Enter, ok
 
 ![](https://imgur.com/zhvSVet.png)
 
-After you're done with your engines, you can save the list to engine list file (3rd or 4th button). To export the engines press the last, sixth button. If everything went right, .cfg file should appear in specified location. (Default location is $My Documents$/Generic Engines/Exports)
+After you're done with your engines, you can save the list to engine list file (3rd or 4th button). To export the engines press the last, sixth button. If everything went right, .cfg file should appear in specified location. (Default location is $My Documents$/Generic Engines/Exports, but can be changed in settings as of v0.1)
 
 ***
 
