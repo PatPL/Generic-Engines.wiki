@@ -1,7 +1,7 @@
 As of v0.1 you can configure Test Flight settings for your engines.
 This page is a short overview of different settings you can tweak.
 
-![](https://imgur.com/xhRdPAN.png)
+![](https://imgur.com/l4chGjh.png)
 
 * Enable Test Flight: This is the master setting. If this is turned off, exported engine will not have Test Flight configs. The settings will still save to .enl file.
 * Rated burn time: This setting indicates how long the engine can run without any reliability penalties. If the engine works longer than is rated burn time, its reliability will start dropping, increasing the chance of failure.
