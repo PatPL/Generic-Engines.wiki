@@ -7,7 +7,7 @@ This page is a short overview of different settings you can tweak.
 * Rated burn time: This setting indicates how long the engine can run without any reliability penalties. If the engine works longer than is rated burn time, its reliability will start dropping, increasing the chance of failure.
 * Ignition success chance (0% data): This represents the chance of succesful ignition while having 0du on the engine.
 * Ignition success chance (100% data): This represents the chance of succesful ignition while having 10000du on the engine.
-* Burn time reliability (0% data): It's used in calculating MTBF. This should represent a chance to complete rated time length burn without failures, while having 0du on the engine.
-* Burn time reliability (0% data): It's used in calculating MTBF. This should represent a chance to complete rated time length burn without failures, while having 10000du on the engine.
+* Burn time reliability (0% data): It's used in calculating [MTBF](https://en.wikipedia.org/wiki/Mean_time_between_failures). This should represent a chance to complete rated time length burn without failures, while having 0du on the engine.
+* Burn time reliability (0% data): It's used in calculating [MTBF](https://en.wikipedia.org/wiki/Mean_time_between_failures). This should represent a chance to complete rated time length burn without failures, while having 10000du on the engine.
 
-[MTBF] = [Rated burn time] * (1 - [Burn time reliability])
+[[MTBF](https://en.wikipedia.org/wiki/Mean_time_between_failures)] = [Rated burn time] * (1 - [Burn time reliability])
