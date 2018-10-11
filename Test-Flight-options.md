@@ -8,6 +8,6 @@ This page is a short overview of different settings you can tweak.
 * Ignition success chance (0% data): This represents the chance of succesful ignition while having 0du on the engine.
 * Ignition success chance (100% data): This represents the chance of succesful ignition while having 10000du on the engine.
 * Burn time reliability (0% data): It's used in calculating [MTBF](https://en.wikipedia.org/wiki/Mean_time_between_failures). This should represent a chance to complete rated time length burn without failures, while having 0du on the engine.
-* Burn time reliability (0% data): It's used in calculating [MTBF](https://en.wikipedia.org/wiki/Mean_time_between_failures). This should represent a chance to complete rated time length burn without failures, while having 10000du on the engine.
+* Burn time reliability (100% data): It's used in calculating [MTBF](https://en.wikipedia.org/wiki/Mean_time_between_failures). This should represent a chance to complete rated time length burn without failures, while having 10000du on the engine.
 
 [[MTBF](https://en.wikipedia.org/wiki/Mean_time_between_failures)] = [Rated burn time] * (1 - [Burn time reliability])
