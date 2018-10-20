@@ -19,7 +19,7 @@ Choose SRB model and plume (This step is not necessary. SRB will work even with 
 
 ![](https://imgur.com/U5n9eZD.png)
 ***
-(Optional) You can set up the thrust curve. It'll make the thrust depend on how much fuel you have left. This particular thrust curve will gradually lower the thrust during burn, and quickly lower the thrust near the end. Low amount of thrust will allow to safely jettison the booster, while it's still emmiting plume. [IRL](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/STS-1_The_Shuttle%27s_Solid_Rocket_Boosters_break_away_from_Columbia%27s_External_Tank.jpg/210px-STS-1_The_Shuttle%27s_Solid_Rocket_Boosters_break_away_from_Columbia%27s_External_Tank.jpg)
+(Optional) You can set up the thrust curve. It'll make the thrust depend on how much fuel you have left. This particular thrust curve will gradually lower the thrust during burn, and quickly lower the thrust near the end. Low amount of thrust will allow to safely jettison the booster, while it's still emmiting plume. [IRL](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/STS-1_The_Shuttle%27s_Solid_Rocket_Boosters_break_away_from_Columbia%27s_External_Tank.jpg/210px-STS-1_The_Shuttle%27s_Solid_Rocket_Boosters_break_away_from_Columbia%27s_External_Tank.jpg) [KSP](https://imgur.com/TENW6Ys.png)
 
 ![](https://imgur.com/a5ZEfMo.png)
 ***
