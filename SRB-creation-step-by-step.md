@@ -33,4 +33,4 @@ Now, that all SRB-critical settings were set, you can change other options. Afte
 ***
 That's it! Your SRB should be in the game. Enjoy!
 
-![]()
+![](https://imgur.com/BPrspkK.png)
