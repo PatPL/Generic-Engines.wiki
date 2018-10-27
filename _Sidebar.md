@@ -8,6 +8,7 @@
 * [SRB creation step by step](https://github.com/PatPL/Generic-Engines/wiki/SRB-creation-step-by-step)
 * [Adding a tank to an engine](https://github.com/PatPL/Generic-Engines/wiki/Adding-a-tank-to-an-engine)
 * [Creating two mode engine](https://github.com/PatPL/Generic-Engines/wiki/Creating-two-mode-engine)
+* [Creating Multimode engine](https://github.com/PatPL/Generic-Engines/wiki/Creating-Multiconfig-engine)
 ***
 ### Other
 * [Differences between .enl & .cfg files](https://github.com/PatPL/Generic-Engines/wiki/Differences-between-.enl-&-.cfg-files)
