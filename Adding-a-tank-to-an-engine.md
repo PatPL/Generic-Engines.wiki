@@ -1,10 +1,7 @@
-Add tank - The main checkbox. It enables everything else.
-
-Limit tank volume - Forces the tank's volume, Regardless of what is in the table below.
-
-Estimated volume - Suggested tank volume based on engine's model, width and height.
-
-Table - You can select default tank contents.
+* Add tank - The main checkbox. It enables everything else.
+* Limit tank volume - Forces the tank's volume, Regardless of what is in the table below.
+* Estimated volume - Suggested tank volume based on engine's model, width and height.
+* Table - You can select default tank contents.
 
 ![](https://imgur.com/oG56Qus.png)
 
